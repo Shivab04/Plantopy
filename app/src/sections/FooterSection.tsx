@@ -199,19 +199,19 @@ export function FooterSection() {
       )}
 
       {/* Decorative Leaves */}
-      <motion.img
-        src="/images/leaf_1.png"
+      <img
+        src="/images/leaf_1.webp"
         alt=""
+        loading="lazy"
+        decoding="async"
         className="absolute bottom-0 left-0 w-48 h-48 opacity-10 pointer-events-none"
-        animate={{ rotate: [-5, 5, -5] }}
-        transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
       />
-      <motion.img
-        src="/images/leaf_2.png"
+      <img
+        src="/images/leaf_2.webp"
         alt=""
+        loading="lazy"
+        decoding="async"
         className="absolute bottom-0 right-0 w-40 h-40 opacity-10 pointer-events-none"
-        animate={{ rotate: [5, -5, 5] }}
-        transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
       />
     </footer>
   );

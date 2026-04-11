@@ -43,15 +43,7 @@ export function ProductSection() {
               <div className="absolute inset-0 bg-[#C9A227]/10 blur-3xl scale-75" />
               
               {/* Main Product Image */}
-              <motion.div
-                className="relative"
-                animate={{ y: [0, -8, 0] }}
-                transition={{
-                  duration: 5,
-                  repeat: Infinity,
-                  ease: "easeInOut",
-                }}
-              >
+              <div className="relative">
                 <img
                   src={productConfig.productImage}
                   alt="Product Packaging"
@@ -59,19 +51,11 @@ export function ProductSection() {
                   decoding="async"
                   className="relative w-full max-w-lg h-auto object-contain drop-shadow-2xl"
                 />
-              </motion.div>
+              </div>
 
               {/* Decorative Elements */}
-              <motion.div
-                className="absolute -top-8 -right-8 w-24 h-24 border border-[#C9A227]/30 rounded-full"
-                animate={{ rotate: 360 }}
-                transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-              />
-              <motion.div
-                className="absolute -bottom-4 -left-4 w-16 h-16 border border-[#C9A227]/20 rounded-full"
-                animate={{ rotate: -360 }}
-                transition={{ duration: 15, repeat: Infinity, ease: "linear" }}
-              />
+              <div className="absolute -top-8 -right-8 w-24 h-24 border border-[#C9A227]/30 rounded-full" />
+              <div className="absolute -bottom-4 -left-4 w-16 h-16 border border-[#C9A227]/20 rounded-full" />
             </div>
           </ScrollReveal>
 

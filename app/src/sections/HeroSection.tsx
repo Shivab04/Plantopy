@@ -63,7 +63,6 @@ export function HeroSection() {
             size={350}
             rotation={-15}
             followMouse
-            sway
             zIndex={5}
           />
           <JungleLeaf
@@ -84,7 +83,6 @@ export function HeroSection() {
             size={400}
             rotation={25}
             followMouse
-            sway
             zIndex={5}
           />
           <JungleLeaf
@@ -141,14 +139,8 @@ export function HeroSection() {
           variants={chocolateVariants}
           className="relative mb-12"
         >
-          <motion.div
+          <div
             className="relative w-72 h-96 md:w-80 md:h-[28rem] lg:w-96 lg:h-[32rem]"
-            animate={{ y: [0, -10, 0] }}
-            transition={{
-              duration: 4,
-              repeat: Infinity,
-              ease: "easeInOut",
-            }}
           >
             {/* Glow Effect */}
             <div className="absolute inset-0 bg-[#C9A227]/20 blur-3xl rounded-full scale-75" />
@@ -170,7 +162,7 @@ export function HeroSection() {
                 <span className="text-[#C9A227] text-sm tracking-wider">{heroConfig.chocolateText}</span>
               </motion.div>
             )}
-          </motion.div>
+          </div>
         </motion.div>
 
         {/* CTA Button */}
