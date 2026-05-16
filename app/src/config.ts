@@ -70,6 +70,7 @@ export interface ProductConfig {
   specs: string;
   specsLabel: string;
   ctaPrimary: string;
+  ctaPrimaryLink: string;
   ctaSecondary: string;
   productImage: string;
 }
@@ -93,6 +94,7 @@ export const productConfig: ProductConfig = {
   specs: "8 AM - 8 PM",
   specsLabel: "Duration",
   ctaPrimary: "Book Now",
+  ctaPrimaryLink: "https://wa.me/917416455252?text=Hi%20Plantopy!%20I'd%20like%20to%20book%20a%20farm%20staycation.",
   ctaSecondary: "View Schedule",
   productImage: "images/experience_package.webp",
 };
@@ -257,9 +259,9 @@ export const footerConfig: FooterConfig = {
   brandTagline: "Find Your Sukoon",
   brandDescription: "Transforming underutilized farms into peaceful urban escapes. Reconnect with nature, one day at a time.",
   socialLinks: [
-    { platform: "instagram", href: "https://instagram.com/plantopy" },
-    { platform: "facebook", href: "https://facebook.com/plantopy" },
-    { platform: "twitter", href: "https://twitter.com/plantopy" }
+    { platform: "instagram", href: " " },
+    { platform: "facebook", href: " " },
+    { platform: "twitter", href: " " }
   ],
   navSectionTitle: "Quick Links",
   navLinks: [

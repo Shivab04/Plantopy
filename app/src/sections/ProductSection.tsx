@@ -129,14 +129,17 @@ export function ProductSection() {
               <ScrollReveal direction="right" delay={0.5}>
                 <div className="flex gap-4">
                   {productConfig.ctaPrimary && (
-                    <motion.button
+                    <motion.a
+                      href={productConfig.ctaPrimaryLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="flex-1 flex items-center justify-center gap-3 px-8 py-4 bg-[#C9A227] text-[#0D2818] font-semibold tracking-wider uppercase transition-all duration-300"
                       whileHover={{ scale: 1.02, boxShadow: '0 0 30px rgba(201, 162, 39, 0.4)' }}
                       whileTap={{ scale: 0.98 }}
                     >
                       <ShoppingBag className="w-5 h-5" />
                       {productConfig.ctaPrimary}
-                    </motion.button>
+                    </motion.a>
                   )}
                   {productConfig.ctaSecondary && (
                     <motion.button
