@@ -89,13 +89,13 @@ export const productConfig: ProductConfig = {
     "Evening bonfire & stargazing",
     "All safety equipment & guidance"
   ],
-  price: "₹1,499",
+  price: "₹2,499",
   priceLabel: "Per Person",
   specs: "8 AM - 8 PM",
   specsLabel: "Duration",
   ctaPrimary: "Book Now",
   ctaPrimaryLink: "https://wa.me/917416455252?text=Hi%20Plantopy!%20I'd%20like%20to%20book%20a%20farm%20staycation.",
-  ctaSecondary: "View Schedule",
+  ctaSecondary: " ",
   productImage: "images/experience_package.webp",
 };
 
@@ -274,7 +274,7 @@ export const footerConfig: FooterConfig = {
   contactSectionTitle: "Contact Us",
   contactAddress: "Plantopy, Hyderabad\nTelangana 500097",
   contactPhone: "+91 7416455252",
-  contactEmail: "hello@plantopy.in",
+  contactEmail: "adauco13@gmail.com",
   newsletterTitle: "Stay Connected",
   newsletterDescription: "Subscribe for updates on new farm partners, seasonal experiences, and exclusive offers.",
   newsletterPlaceholder: "Enter your email",
