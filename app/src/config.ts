@@ -95,7 +95,7 @@ export const productConfig: ProductConfig = {
   specsLabel: "Duration",
   ctaPrimary: "Book Now",
   ctaPrimaryLink: "https://wa.me/917416455252?text=Hi%20Plantopy!%20I'd%20like%20to%20book%20a%20farm%20staycation.",
-  ctaSecondary: " ",
+  ctaSecondary: "",
   productImage: "images/experience_package.webp",
 };
 
